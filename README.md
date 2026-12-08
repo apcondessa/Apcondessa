@@ -167,7 +167,7 @@ This background lets me connect analysis to real business context: I know which 
 - Building an end-to-end **SQL + Python** project on **Databricks** for the **FIAP Datathon**
 - Deepening **SQL** (CTEs, window functions, data modeling) and advanced **DAX** through Alura and FIAP
 - Preparing for the **Microsoft PL-300 (Power BI Data Analyst)** certification after the postgraduate program
-- Looking for a **Junior Data Analyst / BI Analyst** role
+- Looking for a * Data Analyst / BI Analyst** role
 
 ---
 
