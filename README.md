@@ -5,7 +5,7 @@
 <h1 align="center">Hi, I'm Ana Condessa 👋</h1>
 
 <p align="center">
-  <b>Junior Data Analyst · Data Analytics · Business Intelligence</b><br>
+  <b> Data Analyst · Data Analytics · Business Intelligence</b><br>
   Python · SQL · Power BI · AWS · Machine Learning · Applied AI
 </p>
 
