@@ -38,7 +38,8 @@ A business-oriented analysis of a Brazilian e-commerce marketplace.
 
 - Processed **112,000+ sales records**: data cleaning, transformation, and exploratory analysis
 - Built KPIs for **revenue, average ticket, repeat purchases, freight, delivery performance, and regional results**
-- Created **Power BI dashboards** and translated the findings into recommendations on customer behavior and regional performance
+- Modeled the data in a **star schema** (sales fact + 4 dimensions) and built a **5-page Power BI dashboard**
+- Key findings: late deliveries cut review scores from **4.21 to 2.26**, repeat purchase rate is only **3.05%**, and the Southeast drives **64.76%** of revenue — translated into recommendations on delivery SLAs, retention, and margin
 
 `Python` `Pandas` `Power BI` `DAX`
 
@@ -163,7 +164,8 @@ This background lets me connect analysis to real business context: I know which 
 ## 🎯 Current Focus
 
 - Completing the **FIAP Data Analytics** program (2026–2027) and its Tech Challenge projects
-- Deepening **SQL** (CTEs, window functions, data modeling) through an end-to-end **delivery performance analysis**: from SQL queries to a Python model to a Power BI dashboard
+- Building an end-to-end **SQL + Python** project on **Databricks** for the **FIAP Datathon**
+- Deepening **SQL** (CTEs, window functions, data modeling) and advanced **DAX** through Alura and FIAP
 - Preparing for the **Microsoft PL-300 (Power BI Data Analyst)** certification after the postgraduate program
 - Looking for a **Junior Data Analyst / BI Analyst** role
 
