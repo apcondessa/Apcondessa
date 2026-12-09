@@ -31,7 +31,21 @@ Today I'm studying in the **FIAP Data Analytics postgraduate program (2026–202
 
 ## 🚀 Featured Projects
 
-### 🛒 1. E-commerce Analytics — Olist
+### ⛽ 1. Fuel Prices in Brazil (2021–2025) — ANP
+**Personal project · Python + SQL + Machine Learning**
+
+An end-to-end analysis of 4.3 million retail fuel prices collected by ANP across all 27 Brazilian states.
+
+- Built the same cleaning pipeline in **Python (pandas)** and **SQL (PostgreSQL)**, with automated tests checking that both give identical results
+- Adjusted prices for inflation (IPCA): from 2021 to 2025, only diesel rose in real terms (**+5.6%**), while gasoline fell **14.7%** and ethanol **23.2%**
+- Applied **time series ML**: anomaly detection (robust z-score + Isolation Forest) flagged 332 anomalous weeks matching known price shocks, and 12-week forecasts were validated with a rolling backtest
+- Published an **interactive Streamlit dashboard**, with 85 automated tests and CI on GitHub Actions
+
+`Python` `Pandas` `SQL` `PostgreSQL` `Scikit-learn` `Streamlit` `pytest`
+
+🔗 [View project](https://github.com/apcondessa/ANP_analise_dados) · 📊 [Live dashboard](https://anp-combustiveis.streamlit.app/)
+
+### 🛒 2. E-commerce Analytics — Olist
 **FIAP Tech Challenge · Business Intelligence**
 
 A business-oriented analysis of a Brazilian e-commerce marketplace.
@@ -45,7 +59,20 @@ A business-oriented analysis of a Brazilian e-commerce marketplace.
 
 🔗 [View project](https://github.com/apcondessa/analise_exploratorias_dataset_olist)
 
-### 📈 2. The Data & AI Market in Brazil — Cloud Data Lake
+### 🛍️ 3. Amazon Product Performance & Customer Insights
+**FIAP Tech Challenge · Business Intelligence**
+
+A portfolio and customer review analysis of 1,351 products from the Amazon Sales Dataset.
+
+- Built an **11-page Power BI dashboard** with DAX measures and Power Query, plus the same pages as a **Streamlit app**
+- Corrected review double-counting across product variants (18.2M unique reviews instead of 23.8M) and segmented products by engagement and rating
+- Found 49 high-engagement products rated below 4.0 (30 of them in Electronics) and 81 well-rated "hidden gems", and turned them into pricing and marketing recommendations
+
+`Power BI` `DAX` `Power Query` `Python` `Streamlit`
+
+🔗 [View project](https://github.com/apcondessa/Analise_Amazon_fase_4_Fiap) · 📊 [Live dashboard](https://amazon-fase4-fiap.streamlit.app)
+
+### 📈 4. The Data & AI Market in Brazil — Cloud Data Lake
 **FIAP Tech Challenge · Big Data Analytics**
 
 An end-to-end data project exploring Brazil's data and AI job market using industry survey data.
@@ -58,20 +85,20 @@ An end-to-end data project exploring Brazil's data and AI job market using indus
 
 🔗 [View project](https://github.com/apcondessa/Mercado_de_Dados_Brasil)
 
-### 🍷 3. Wine Quality Classification
+### 🍷 5. Wine Quality Classification
 **FIAP Tech Challenge · Machine Learning**
 
 A classification model to predict wine quality from physicochemical attributes.
 
-- Performed EDA, feature engineering, and data preparation
-- Compared classification algorithms and evaluated their performance
-- Reached **85.42% accuracy with Random Forest** and explained the results in business terms
+- Performed EDA, outlier analysis, and leakage-free preprocessing with scikit-learn pipelines
+- Compared Logistic Regression, Random Forest, and Gradient Boosting with 5-fold cross-validation, focusing on F1 because only 13.9% of wines are high quality
+- Selected **Random Forest** (F1 **0.68**, precision **0.74**, ROC-AUC **0.91** on the high-quality class) and explained the results in business terms
 
 `Python` `Pandas` `Scikit-learn` `Random Forest`
 
 🔗 [View project](https://github.com/apcondessa/Wine-quality-classification-desafio)
 
-### 🤖 4. AI Planning Assistant
+### 🤖 6. AI Planning Assistant
 **DIO · Santander Open Academy · Final Project (2026)**
 
 An AI-powered planning assistant that turns goals into action plans and weekly routines.
